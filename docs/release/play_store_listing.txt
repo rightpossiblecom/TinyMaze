@@ -1,0 +1,16 @@
+Short Description:
+A minimal and calm maze navigation game designed for focus and relaxation.
+
+Full Description:
+TinyMaze is a minimalist puzzle game that invites you to a world of calm and focus. Navigate through beautifully crafted mazes with simple, intuitive controls. 
+
+Designed with a "Minimal Calm" aesthetic, TinyMaze provides a peaceful gaming experience free from distractions. Whether you have a few minutes or an hour, immerse yourself in the gentle flow of maze navigation, solve increasingly complex levels, and enjoy the satisfying progression.
+
+Key Features:
+- Minimalist visual design for a focused experience.
+- Intuitive and smooth navigation controls.
+- Progressively challenging levels.
+- Calm and relaxing atmosphere.
+- No intrusive ads or distractions.
+
+Experience the joy of simple navigation. Download TinyMaze today.
