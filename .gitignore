@@ -49,7 +49,3 @@ app.*.map.json
 .agents/
 _agent/
 _agents/
-
-# Android signing
-/android/key.properties
-*.jks
